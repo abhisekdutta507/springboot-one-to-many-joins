@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: store
+  datasource:
+    url: jdbc:mysql://localhost:3306/store?createDatabaseIfNotExist=true
+    username: root
+    password: <<password>>
+  jpa:
+    show-sql: true
+
+  mail:
+  server:
+    url: https://api.sendgrid.com
+    apiKey: <<password>>
+    host: sendgrid.com
+    port: 4004
+
+payment:
+  service:
+    type: payu
