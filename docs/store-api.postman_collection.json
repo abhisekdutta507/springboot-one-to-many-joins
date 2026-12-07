@@ -1,0 +1,175 @@
+{
+  "info": {
+    "_postman_id": "0c1e0c20-6765-4b11-8ce9-76b9495baa87",
+    "name": "Java SpringBoot API's",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "4293302"
+  },
+  "item": [
+    {
+      "name": "users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/v1/users",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "users"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 OK",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/v1/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "v1",
+                "users"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 06 Dec 2026 06:30:43 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n  {\n    \"phone\": \"+918697902140\",\n    \"email\": \"abhisek.dutta.507@gmail.com\",\n    \"firstName\": \"Abhisek\",\n    \"lastName\": \"\",\n    \"dob\": \"1996-07-18\",\n    \"id\": 1\n  },\n  {\n    \"phone\": \"+919836137914\",\n    \"email\": \"purkaitlila27@gmail.com\",\n    \"firstName\": \"Lila\",\n    \"lastName\": \"Purkait\",\n    \"dob\": \"1998-04-13\",\n    \"id\": 2\n  }\n]"
+        }
+      ]
+    },
+    {
+      "name": "userById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/v1/users/10",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "users",
+            "10"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 OK",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/v1/users/1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "v1",
+                "users",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 06 Dec 2026 06:30:50 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"phone\": \"+918697902140\",\n  \"email\": \"abhisek.dutta.507@gmail.com\",\n  \"firstName\": \"Abhisek\",\n  \"lastName\": \"\",\n  \"dob\": \"1996-07-18\",\n  \"id\": 1\n}"
+        }
+      ]
+    },
+    {
+      "name": "addresses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/v1/addresses",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "addresses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addressById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/v1/addresses/10",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "addresses",
+            "10"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
